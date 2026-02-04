@@ -66,7 +66,7 @@ test('@Webst Client App login', async ({ page }) => {
 });
 
 test('@Sign Out Test', async ({ page }) => {
-   // Login first
+   
    const email = "anshika@gmail.com";
    await page.goto("https://rahulshettyacademy.com/client");
    await page.locator("#userEmail").fill(email);
